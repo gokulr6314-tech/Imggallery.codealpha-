@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Image Gallery</title>
+  
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container header-content">
+      <a href="#" class="logo" id="logo">
+        <div class="logo-icon">🌿</div>
+        <span>Image Gallery</span>
+      </a>
+
+      <div class="header-actions">
+        <div class="search-wrapper">
+          <span class="search-icon"></span>
+          <input 
+            type="text" 
+            id="search-input" 
+            class="search-input" 
+            placeholder="Search moments..." 
+            aria-label="Search photos"
+          />
+        </div>
+
+        <button id="theme-toggle" class="theme-toggle-btn" title="Toggle Light/Dark Theme" aria-label="Toggle Theme">
+          🌙
+        </button>
+      </div>
+    </div>
+  </header>
+
+
+  <main class="container">
+    <section class="hero">
+      <h1 class="hero-title">Image Gallery </h1>
+      <p class="hero-subtitle">A curated collection of organic landscapes</p>
+
+      <div class="filter-container">
+        <button class="filter-btn active" data-filter="all">All Works</button>
+        <button class="filter-btn" data-filter="nature">Nature</button>
+        <button class="filter-btn" data-filter="travel">Travel</button>
+        <button class="filter-btn" data-filter="architecture">Architecture</button>
+        <button class="filter-btn" data-filter="people">People</button>
+        <button class="filter-btn" data-filter="animals">Animals</button>
+      </div>
+    </section>
+
+   
+    <section class="gallery-section">
+      <div class="gallery" id="gallery">
+
+     
+        <div class="gallery-item" data-category="nature" >
+          <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80" alt="Alpine Reflection Lake" class="gallery-img" loading="lazy" />
+          <div class="gallery-overlay">
+            <span class="card-category">Nature</span>
+          </div>
+        </div>
+
+        
+        <div class="gallery-item" data-category="travel" >
+          <img src="https://images.unsplash.com/photo-1507608616759-54f48f0af0ee?auto=format&fit=crop&w=1200&q=80" alt="Cappadocia Hot Air Balloons" class="gallery-img" loading="lazy" />
+          <div class="gallery-overlay">
+            <span class="card-category">Travel</span>
+          </div>
+        </div>
+
+   
+        <div class="gallery-item" data-category="architecture" >
+          <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80" alt="Glass & Steel Skyscraper" class="gallery-img" loading="lazy" />
+          <div class="gallery-overlay">
+            <span class="card-category">Architecture</span>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="people" >
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1200&q=80" alt="Golden Hour Portrait" class="gallery-img" loading="lazy" />
+          <div class="gallery-overlay">
+            <span class="card-category">People</span>
+          </div>
+        </div>
+
+        
+        <div class="gallery-item" data-category="animals">
+          <img src="https://images.unsplash.com/photo-1474511320723-9a56873867b5?auto=format&fit=crop&w=1200&q=80" alt="Red Fox " class="gallery-img" loading="lazy" />
+          <div class="gallery-overlay">
+            <span class="card-category">Animals</span>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="no-results" id="no-results">
+        <div class="no-results-icon">🌾</div>
+        <h3>No photos found</h3>
+        <p>Try searching for another keyword or selecting a different category.</p>
+      </div>
+    </section>
+  </main>
+
+  
+  <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+    <div class="lightbox-container">
+      <button id="close-btn" class="lightbox-btn close-btn" title="Close (Esc)" aria-label="Close modal">&times;</button>
+      <button id="prev-btn" class="lightbox-btn prev-btn" title="Previous image (Left Arrow)" aria-label="Previous photo">&#10094;</button>
+      <button id="next-btn" class="lightbox-btn next-btn" title="Next image (Right Arrow)" aria-label="Next photo">&#10095;</button>
+      <div class="lightbox-img-wrapper">
+        <img id="lightbox-img" src="" alt="Enlarged photo preview" />
+      </div>
+      <div class="lightbox-caption">
+        <div class="caption-details">
+          <h3 id="lightbox-title" class="caption-title">Image Title</h3>
+          <div id="lightbox-info" class="caption-sub"></div>
+        </div>
+        <div id="lightbox-counter" class="caption-counter">1 of 5</div>
+      </div>
+    </div>
+  </div>
+  <footer>
+    <div class="container footer-content">
+      <div class="footer-badges">
+        <span class="badge">5 Curated Works</span>
+        <span class="badge">Organic Tones</span>
+        <span class="badge">Fully Responsive</span>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js" defer></script>
+</body>
+</html>
+
+
